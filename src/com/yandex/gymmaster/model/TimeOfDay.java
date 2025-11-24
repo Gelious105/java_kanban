@@ -27,8 +27,7 @@ public class TimeOfDay implements Comparable<TimeOfDay> {
         int h = Integer.compare(this.hours, other.hours);
         if (h != 0) {
             return h;
-        }
-        else {
+        } else {
             return Integer.compare(this.minutes, other.minutes);
         }
     }
